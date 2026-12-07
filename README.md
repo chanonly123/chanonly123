@@ -69,6 +69,17 @@ Reach me: chan.only.123@gmail.com
 
 ## Checkout my <a href="https://chanonly123.github.io/resume/">Online resume</a>
 
+## Certifications
+
+<p>
+  <a href="https://www.credly.com/badges/bcf65926-8160-444f-95ae-48e013248308/public_url" target="_blank">
+    <img height="150" alt="Claude Certified Architect - Foundations" src="https://images.credly.com/images/f2040db3-3904-4240-8966-e87b1510bea0/linkedin_thumb_blob" />
+  </a>
+  <a href="https://www.credly.com/badges/2f83355f-a6a3-4513-b224-a1ca7979b202/public_url" target="_blank">
+    <img height="150" alt="Claude Certified Developer - Foundations" src="https://images.credly.com/images/f101c6ac-8a2d-4220-b381-70e3e6c364e3/linkedin_thumb_blob" />
+  </a>
+</p>
+
 ## <img src="https://media1.giphy.com/media/Q8PQ1KuarrYucCMVTJ/giphy.gif?cid=ecf05e47odgm8bs8cmb8cf1ijmfzqaeeu9fzmx6nbcv06ky2&rid=giphy.gif" width="30"> Tutorial blogs
 
 <a href="https://medium.com/@chan.only.123/bringing-juce-to-flutter-a-walk-in-the-park-part-1-flutter-ios-569dee72d7e8" target="_blank">Bringing JUCE to Flutter: A Walk in the Park</a>
